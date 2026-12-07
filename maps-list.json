@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T03:23:43+00:00",
+ "updatedAt": "2026-12-07T03:03:14+00:00",
  "places": [
   {
    "name": "Barra Chalaca Arévalo",
@@ -194,8 +194,8 @@
    "name": "Hierro Parrilla San Telmo",
    "addr": "Bolívar 970, C1066AAT Cdad. Autónoma de Buenos Aires, Argentína",
    "ll": [
-    -34.61915,
-    -58.37248
+    -34.61921,
+    -58.37265
    ],
    "note": ""
   },
