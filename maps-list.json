@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T03:03:14+00:00",
+ "updatedAt": "2026-12-07T23:38:47+00:00",
  "places": [
   {
    "name": "Barra Chalaca Arévalo",
@@ -563,8 +563,8 @@
    "name": "La Cabrera",
    "addr": "José A. Cabrera 5100, C1414BGR Cdad. Autónoma de Buenos Aires, Argentina",
    "ll": [
-    -34.58898,
-    -58.43323
+    -34.58899,
+    -58.43324
    ],
    "note": ""
   },
@@ -608,8 +608,8 @@
    "name": "Teatro Colón",
    "addr": "Cerrito 628, C1010 Cdad. Autónoma de Buenos Aires, Argentina",
    "ll": [
-    -34.60115,
-    -58.38333
+    -34.60106,
+    -58.38309
    ],
    "note": ""
   },
