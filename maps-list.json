@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T23:38:47+00:00",
+ "updatedAt": "2026-12-09T06:29:42+00:00",
  "places": [
   {
    "name": "Barra Chalaca Arévalo",
@@ -806,8 +806,8 @@
    "name": "Jardín Japonés",
    "addr": "Av. Casares 3450, C1425EWN C1425EWN, Cdad. Autónoma de Buenos Aires, Argentina",
    "ll": [
-    -34.57464,
-    -58.40984
+    -34.57515,
+    -58.40883
    ],
    "note": ""
   },
