@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T06:29:42+00:00",
+ "updatedAt": "2026-12-10T00:38:54+00:00",
  "places": [
   {
    "name": "Barra Chalaca Arévalo",
@@ -356,8 +356,8 @@
    "name": "Plaza Independencia",
    "addr": "Gral. Espejo 300, M5502 AVJ, Mendoza, Argentina",
    "ll": [
-    -32.88956,
-    -68.84483
+    -32.88947,
+    -68.8455
    ],
    "note": ""
   },
